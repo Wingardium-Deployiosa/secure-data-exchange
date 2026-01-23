@@ -71,7 +71,7 @@ Architecture Flow:
 
 5. IMPLEMENTATION DETAILS
 
-	5.1. Public Key Infrastructure (PKI)
+   5.1. Public Key Infrastructure (PKI)
 
 A Root Certificate Authority (CA) was created using OpenSSL. The Root CA generated
 a private key and a self-signed root certificate. This CA was used to sign and
@@ -82,21 +82,21 @@ Server and client key pairs were generated, and certificate signing requests
 digital certificates.
 
 
-	5.2. Symmetric Encryption
+   5.2. Symmetric Encryption
 
 Symmetric encryption was implemented using the Advanced Encryption Standard
 (AES). A randomly generated 256-bit AES key was used to encrypt the data file.
 AES was chosen due to its efficiency and strong security properties.
 
 
-	5.3. Asymmetric Encryption
+   5.3. Asymmetric Encryption
 
 Asymmetric encryption using RSA was implemented to protect the AES key. The AES
 key was encrypted using the server's public key, ensuring that only the server
 can decrypt and access the symmetric key.
 
 
-	5.4. Digital Signatures
+   5.4. Digital Signatures
 
 Digital signatures were implemented to ensure data integrity and
 non-repudiation. The encrypted data was signed using the client's private key.
@@ -104,7 +104,7 @@ The signature was verified using the client's public key to confirm authenticity
 and detect tampering.
 
 
-	5.5. Secure Communication using SSL/TLS
+   5.5. Secure Communication using SSL/TLS
 
 Secure communication between the client and server was established using
 SSL/TLS. Mutual TLS (mTLS) was implemented, where both client and server
